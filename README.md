@@ -7,7 +7,7 @@
 - [`index.html`](index.html): повна версія з панелями
 - [`view.html`](view.html): версія без тексту, лише машина й кілька іконок
 
-**Відкрити одразу:** https://warchangers.github.io/feroza/ (без тексту: https://warchangers.github.io/feroza/view.html)
+**Відкрити одразу:** https://wchangers.github.io/feroza/ (без тексту: https://wchangers.github.io/feroza/view.html)
 
 Файл можна й завантажити та відкрити подвійним клацанням.
 
